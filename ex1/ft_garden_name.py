@@ -1,3 +1,3 @@
 def ft_garden_name():
-    input("Enter garden name:", )
-    print("")
+    x = input("Enter garden name:")
+    print()
