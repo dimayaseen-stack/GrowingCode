@@ -1,3 +1,4 @@
 def ft_garden_name():
-    x = input("Enter garden name:")
-    print()
+    name = input("Enter garden name: ")
+    print("Garden:", name)
+    print("Status: Growing well!")
